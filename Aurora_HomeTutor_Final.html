@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURORA HOMETUTOR - Bhopal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+      color: #222;
+    }
+    header {
+      background: #1e1e1e;
+      color: white;
+      text-align: center;
+      padding: 0;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      position: relative;
+    }
+    header img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-bottom: 4px solid #ffcc33;
+    }
+    header h1 {
+      position: absolute;
+      bottom: 15%;
+      left: 50%;
+      transform: translateX(-50%);
+      color: #ffcc33;
+      font-size: 3rem;
+      text-shadow: 0 0 10px rgba(0,0,0,0.8);
+      margin: 0;
+    }
+    header p {
+      position: absolute;
+      bottom: 5%;
+      left: 50%;
+      transform: translateX(-50%);
+      color: white;
+      font-style: italic;
+      font-size: 1.2rem;
+      text-shadow: 0 0 10px rgba(0,0,0,0.8);
+    }
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 2rem auto;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      padding: 2rem;
+      animation: fadeIn 1s ease;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    h2 {
+      color: #1e88e5;
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+    p, li {
+      line-height: 1.6;
+    }
+    .section {
+      margin: 2rem 0;
+    }
+    .contact-buttons {
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+    .contact-buttons a {
+      display: inline-block;
+      margin: 0.5rem;
+      padding: 0.8rem 1.5rem;
+      border-radius: 25px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: transform 0.2s;
+    }
+    .call-btn { background: #43a047; }
+    .whatsapp-btn { background: #25d366; }
+    .contact-buttons a:hover {
+      transform: scale(1.05);
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      width: 90%;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    input, textarea {
+      padding: 0.8rem;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+    button {
+      background: #1e88e5;
+      color: white;
+      padding: 0.8rem;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #1565c0;
+    }
+    iframe {
+      width: 100%;
+      height: 300px;
+      border: 0;
+      border-radius: 12px;
+      margin-top: 1rem;
+    }
+    footer {
+      background: #1e88e5;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      border-radius: 0 0 20px 20px;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="A_digital_graphic_design_features_the_logo_and_tag.png" alt="Aurora Services Poster">
+    <h1>AURORA HOMETUTOR</h1>
+    <p>B.Tech, M.Sc (Mathematics) | Home Tutoring in Bhopal</p>
+  </header>
+
+  <div class="container">
+    <section class="section" id="about">
+      <h2>About Me</h2>
+      <p>Hello! I’m <strong>Gopal Singh</strong>, a dedicated home tutor with a B.Tech degree and an M.Sc in Mathematics. 
+      I specialize in teaching students from class 6 to 12 and JEE aspirants. My goal is to make mathematics simple, engaging, and enjoyable for every learner. 
+      I believe in personalized learning — understanding each student’s needs and helping them grow at their own pace.</p>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Services</h2>
+      <ul>
+        <li>One-on-one home tutoring for Classes 6–12 (CBSE, ICSE, State Board)</li>
+        <li>JEE Mathematics preparation and concept clearing</li>
+        <li>Special doubt-solving sessions</li>
+        <li>Regular performance tracking and feedback</li>
+      </ul>
+      <p style="text-align:center; margin-top:1rem;"><strong>Note:</strong> Services are available <span style="color:#d32f2f;">only in Bhopal</span>.</p>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contact Me</h2>
+      <div class="contact-buttons">
+        <a href="tel:9589634405" class="call-btn">📞 Call Now</a>
+        <a href="https://wa.me/919589634405" class="whatsapp-btn">💬 WhatsApp</a>
+      </div>
+      <p style="text-align:center; margin:1rem 0;">Or send your details below and I’ll contact you shortly.</p>
+      <form action="https://formspree.io/f/your-form-id" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="text" name="class" placeholder="Student Class (e.g. 10th, 12th, JEE)" required />
+        <input type="text" name="location" placeholder="Your Location in Bhopal" required />
+        <input type="email" name="email" placeholder="Your Email (optional)" />
+        <textarea name="message" rows="4" placeholder="Any additional details"></textarea>
+        <button type="submit">Send Inquiry</button>
+      </form>
+    </section>
+
+    <section class="section" id="location">
+      <h2>Location</h2>
+      <p style="text-align:center;">I provide home tutoring services across major areas of Bhopal.</p>
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14743.303687679158!2d77.38997848715817!3d23.231706030615445!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c43b9ecb0d803%3A0x1f55d7992f0dcce2!2sBhopal%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin">
+      </iframe>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 AURORA HOMETUTOR | Designed with ❤️ by your friend</p>
+  </footer>
+</body>
+</html>
